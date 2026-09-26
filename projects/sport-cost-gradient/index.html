@@ -883,6 +883,12 @@ button#theme-toggle:hover {
   min-width: 0;
 }
 
+.abstract-side {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
 .journal-box {
   margin-top: 0;
   padding: 1.2rem;
@@ -1401,10 +1407,14 @@ button#theme-toggle:hover {
       
         
 <h2 id="abstract">Abstract</h2>
-<p>The sports economics literature hypothesizes that income inequality restricts Olympic talent in expensive sports by pricing out potential athletes from lower-income households. I test this affordability hypothesis using a novel two-dimensional cost classification (personal equipment cost and training facility cost) for 41 Olympic sports, estimating a game-level panel covering 71 countries across seven Summer Games (2000–2024) with year-specific economic predictors and lagged performance controls. The aggregate Gini-performance relationship is near zero, a Galton&rsquo;s Problem artifact absorbed by cultural proximity controls. Yet disaggregation by sport cost reveals a significant interaction: in individual sports among upper-income countries, inequality increasingly hurts performance as equipment cost rises (β = −0.68*), with a crossover from positive to negative at approximately €3,000. The gradient operates through personal equipment cost, not training facility cost (which is captured by GDP), and is predominantly contemporaneous: controlling for lagged performance attenuates the coefficient by only 30%. However, the gradient is concentrated: removing the United States alone reduces the individual-sport gradient by 67%. The gradient is robust across specifications, time periods, genders, and decomposition methods. A forward microsimulation reproduces 71% of the empirical gradient, and matches the aggregated gradient when the United States is excluded. The simulation does not account for third parties absorbing household sport costs, such as the US college athletics system or state-run sport schools, which may explain the remaining gap.</p>
+<blockquote>
+<p><strong>Author&rsquo;s note, August 2026.</strong> This version is superseded in part. Subsequent work rebuilt the sport-cost metric from itemised federation sources and added biographical micro-data on the family background of the 305 United States top-six finishers at the 2016, 2020 and 2024 Games. Two changes bear on the text as posted. First, the cost measure used here is narrower than the one now used, and the estimated interaction between inequality and sport cost is sensitive to that choice. Second, the explanation offered for the United States — third-party cost absorption through the NCAA — is incomplete: part of the US pattern reflects measurement error in the cost ordering of several US sports, whose pathways run through market-rate clubs rather than the federation model the benchmark is built on. A revised version will be posted once the underlying coding is verified.</p>
+</blockquote>
+<p><strong>Original abstract (March 2026).</strong> The sports economics literature hypothesizes that income inequality restricts Olympic talent in expensive sports by pricing out potential athletes from lower-income households. I test this affordability hypothesis using a novel two-dimensional cost classification (personal equipment cost and training facility cost) for 41 Olympic sports, estimating a game-level panel covering 71 countries across seven Summer Games (2000–2024) with year-specific economic predictors and lagged performance controls. The aggregate Gini-performance relationship is near zero, a Galton&rsquo;s Problem artifact absorbed by cultural proximity controls. Yet disaggregation by sport cost reveals a significant interaction: in individual sports among upper-income countries, inequality increasingly hurts performance as equipment cost rises (β = −0.68*), with a crossover from positive to negative at approximately €3,000. The gradient operates through personal equipment cost, not training facility cost (which is captured by GDP), and is predominantly contemporaneous: controlling for lagged performance attenuates the coefficient by only 30%. However, the gradient is concentrated: removing the United States alone reduces the individual-sport gradient by 67%. The gradient is robust across specifications, time periods, genders, and decomposition methods. A forward microsimulation reproduces 71% of the empirical gradient, and matches the aggregated gradient when the United States is excluded. The simulation does not account for third parties absorbing household sport costs, such as the US college athletics system or state-run sport schools, which may explain the remaining gap.</p>
 
       
     </div>
+    <div class="abstract-side">
     
     <aside class="journal-box">
       <h3 class="journal-box-heading">Research Journal</h3>
@@ -1412,6 +1422,14 @@ button#theme-toggle:hover {
       <a href="/projects/sport-cost-gradient/blog/" class="journal-box-link">Read the journal &rarr;</a>
     </aside>
     
+    
+    <aside class="journal-box privacy-box">
+      <h3 class="journal-box-heading">Privacy</h3>
+      <p class="journal-box-text">The project uses biographical information about the 305 US top-six finishers at the 2016, 2020 and 2024 Games and their parents. What is used, how it is protected, and how to object.</p>
+      <a href="/projects/sport-cost-gradient/privacy/" class="journal-box-link">Read the privacy notice &rarr;</a>
+    </aside>
+    
+    </div>
   </div>
 
   
